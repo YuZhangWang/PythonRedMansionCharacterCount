@@ -30,7 +30,7 @@
 | 原始目录 | `Python/22RedMansionCharacterCount` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonRedMansionCharacterCount`](https://github.com/YuZhangWang/PythonRedMansionCharacterCount) |
-| 配套博客 | [《红楼梦》人物词频统计](https://yuzhang.wang/project-python-red-mansion-character-count/) |
+| 配套博客 | [《红楼梦》人物词频统计](https://yuzhang.wang/311-python-red-mansion-character-count/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ StopWords = {
 
 ## 相关文章
 
-- 博客文章：[《红楼梦》人物词频统计](https://yuzhang.wang/project-python-red-mansion-character-count/)
+- 博客文章：[《红楼梦》人物词频统计](https://yuzhang.wang/311-python-red-mansion-character-count/)
 - GitHub 仓库：[PythonRedMansionCharacterCount](https://github.com/YuZhangWang/PythonRedMansionCharacterCount)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
